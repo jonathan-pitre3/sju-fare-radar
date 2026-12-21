@@ -1741,7 +1741,7 @@
     "median": 672.0,
     "p25": 600.0,
     "p10": 552.0,
-    "n": 1242,
+    "n": 1230,
     "ready": true,
     "delta_pct": -18
    },
@@ -3568,10 +3568,10 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 825.0,
+    "median": 824.5,
     "p25": 751.0,
-    "p10": 704.0,
-    "n": 704,
+    "p10": 703.5,
+    "n": 696,
     "ready": true,
     "delta_pct": 24
    },
@@ -5400,10 +5400,10 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 1689.0,
+    "median": 1694.0,
     "p25": 1376.0,
     "p10": 1229.0,
-    "n": 600,
+    "n": 594,
     "ready": true,
     "delta_pct": -8
    },
@@ -7196,9 +7196,9 @@
    "region": "latam",
    "stats": {
     "median": 526.0,
-    "p25": 422.0,
-    "p10": 309.80000000000007,
-    "n": 717,
+    "p25": 421.5,
+    "p10": 305.0,
+    "n": 711,
     "ready": true,
     "delta_pct": -3
    },
@@ -8955,12 +8955,12 @@
    "kind": "destination",
    "region": "north_america",
    "stats": {
-    "median": 328.5,
-    "p25": 266.75,
-    "p10": 231.10000000000002,
-    "n": 652,
+    "median": 332.5,
+    "p25": 267.25,
+    "p10": 231.3,
+    "n": 634,
     "ready": true,
-    "delta_pct": 10
+    "delta_pct": 9
    },
    "spark60": [
     330.0,
@@ -10736,10 +10736,10 @@
    "kind": "destination",
    "region": "latam",
    "stats": {
-    "median": 464.0,
-    "p25": 412.25,
+    "median": 465.0,
+    "p25": 412.75,
     "p10": 372.0,
-    "n": 578,
+    "n": 572,
     "ready": true,
     "delta_pct": -1
    },
@@ -12357,12 +12357,12 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 858.5,
+    "median": 860.5,
     "p25": 749.0,
     "p10": 647.0,
-    "n": 598,
+    "n": 592,
     "ready": true,
-    "delta_pct": 20
+    "delta_pct": 19
    },
    "spark60": [
     784.0,
@@ -13902,9 +13902,9 @@
    "region": "latam",
    "stats": {
     "median": 313.0,
-    "p25": 296.0,
+    "p25": 299.0,
     "p10": 272.0,
-    "n": 507,
+    "n": 501,
     "ready": true,
     "delta_pct": -2
    },
@@ -15460,7 +15460,7 @@
     "median": 382.0,
     "p25": 359.0,
     "p10": 342.0,
-    "n": 571,
+    "n": 551,
     "ready": true,
     "delta_pct": -22
    },
@@ -17035,12 +17035,12 @@
    "kind": "positioning",
    "region": "north_america",
    "stats": {
-    "median": 407.5,
+    "median": 409.0,
     "p25": 362.0,
-    "p10": 339.8,
-    "n": 480,
+    "p10": 342.0,
+    "n": 474,
     "ready": true,
-    "delta_pct": -9
+    "delta_pct": -10
    },
    "spark60": [
     375.0,
@@ -18664,9 +18664,9 @@
    "region": "asia",
    "stats": {
     "median": 1686.0,
-    "p25": 1403.0,
-    "p10": 1261.0,
-    "n": 568,
+    "p25": 1395.0,
+    "p10": 1260.5,
+    "n": 560,
     "ready": true,
     "delta_pct": -29
    },
@@ -20276,9 +20276,9 @@
    "region": "asia",
    "stats": {
     "median": 1851.0,
-    "p25": 1416.0,
-    "p10": 1298.0,
-    "n": 549,
+    "p25": 1416.75,
+    "p10": 1300.5,
+    "n": 544,
     "ready": true,
     "delta_pct": -3
    },
@@ -21887,8 +21887,8 @@
    "stats": {
     "median": 1373.0,
     "p25": 1032.0,
-    "p10": 880.2,
-    "n": 625,
+    "p10": 876.2,
+    "n": 617,
     "ready": true,
     "delta_pct": -42
    },
@@ -23542,12 +23542,12 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 2001.0,
-    "p25": 1454.0,
-    "p10": 1209.0,
-    "n": 457,
+    "median": 2013.0,
+    "p25": 1462.5,
+    "p10": 1214.0,
+    "n": 451,
     "ready": true,
-    "delta_pct": -1
+    "delta_pct": -2
    },
    "spark60": [
     1952.0,
@@ -25221,10 +25221,10 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 1368.0,
+    "median": 1373.0,
     "p25": 1258.0,
     "p10": 1119.0,
-    "n": 477,
+    "n": 471,
     "ready": true,
     "delta_pct": -8
    },
@@ -26739,9 +26739,9 @@
    "region": "asia",
    "stats": {
     "median": 1799.5,
-    "p25": 1449.75,
-    "p10": 1179.0,
-    "n": 476,
+    "p25": 1455.0,
+    "p10": 1164.0,
+    "n": 470,
     "ready": true,
     "delta_pct": -33
    },
@@ -28286,12 +28286,12 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 1765.0,
-    "p25": 1426.5,
-    "p10": 1339.0,
-    "n": 499,
+    "median": 1777.0,
+    "p25": 1439.0,
+    "p10": 1342.0,
+    "n": 493,
     "ready": true,
-    "delta_pct": 0
+    "delta_pct": -1
    },
    "spark60": [
     1725.0,
@@ -29942,10 +29942,10 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 940.0,
-    "p25": 792.5,
-    "p10": 598.0,
-    "n": 523,
+    "median": 938.0,
+    "p25": 792.0,
+    "p10": 585.4000000000001,
+    "n": 515,
     "ready": true,
     "delta_pct": -16
    },
@@ -31534,7 +31534,7 @@
     "median": 863.0,
     "p25": 816.0,
     "p10": 779.0,
-    "n": 519,
+    "n": 511,
     "ready": true,
     "delta_pct": -8
    },
@@ -33152,10 +33152,10 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 896.5,
+    "median": 897.0,
     "p25": 820.0,
-    "p10": 767.3,
-    "n": 444,
+    "p10": 766.5,
+    "n": 436,
     "ready": true,
     "delta_pct": -4
    },
@@ -34761,10 +34761,10 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 733.0,
+    "median": 735.0,
     "p25": 666.0,
-    "p10": 624.4,
-    "n": 493,
+    "p10": 619.8000000000001,
+    "n": 485,
     "ready": true,
     "delta_pct": -9
    },
@@ -36353,8 +36353,8 @@
    "stats": {
     "median": 834.0,
     "p25": 750.0,
-    "p10": 730.0,
-    "n": 555,
+    "p10": 729.8,
+    "n": 549,
     "ready": true,
     "delta_pct": 0
    },
@@ -37939,12 +37939,12 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 860.0,
-    "p25": 738.0,
+    "median": 872.0,
+    "p25": 740.5,
     "p10": 661.0,
-    "n": 437,
+    "n": 431,
     "ready": true,
-    "delta_pct": 2
+    "delta_pct": 1
    },
    "spark60": [
     661.0,
@@ -39464,10 +39464,10 @@
    "kind": "connector",
    "region": "asia",
    "stats": {
-    "median": 984.0,
-    "p25": 930.0,
+    "median": 987.0,
+    "p25": 929.5,
     "p10": 846.0,
-    "n": 477,
+    "n": 471,
     "ready": true,
     "delta_pct": -2
    },
@@ -40964,9 +40964,9 @@
    "region": "europe",
    "stats": {
     "median": 217.0,
-    "p25": 189.0,
+    "p25": 190.0,
     "p10": 157.0,
-    "n": 501,
+    "n": 495,
     "ready": true,
     "delta_pct": -10
    },
@@ -42476,7 +42476,7 @@
     "median": 168.0,
     "p25": 135.0,
     "p10": 110.0,
-    "n": 468,
+    "n": 462,
     "ready": true,
     "delta_pct": -11
    },
@@ -43950,10 +43950,10 @@
    "kind": "connector",
    "region": "europe",
    "stats": {
-    "median": 233.0,
-    "p25": 185.0,
+    "median": 232.0,
+    "p25": 184.0,
     "p10": 135.0,
-    "n": 491,
+    "n": 485,
     "ready": true,
     "delta_pct": -19
    },
@@ -45422,8 +45422,8 @@
    "stats": {
     "median": 427.0,
     "p25": 376.0,
-    "p10": 320.0,
-    "n": 466,
+    "p10": 321.8,
+    "n": 460,
     "ready": true,
     "delta_pct": 0
    },
@@ -46938,10 +46938,10 @@
    "kind": "connector",
    "region": "asia",
    "stats": {
-    "median": 1122.5,
-    "p25": 985.5,
+    "median": 1126.5,
+    "p25": 984.5,
     "p10": 894.0,
-    "n": 480,
+    "n": 474,
     "ready": true,
     "delta_pct": -9
    },
@@ -48466,7 +48466,7 @@
     "median": 672.0,
     "p25": 600.0,
     "p10": 552.0,
-    "n": 1242,
+    "n": 1230,
     "ready": true,
     "delta_pct": -18
    },
@@ -49942,9 +49942,9 @@
    "region": "latam",
    "stats": {
     "median": 362.0,
-    "p25": 299.0,
-    "p10": 253.3,
-    "n": 824,
+    "p25": 301.5,
+    "p10": 254.0,
+    "n": 803,
     "ready": true,
     "delta_pct": 3
    },
@@ -51455,10 +51455,10 @@
    "kind": "destination",
    "region": "latam",
    "stats": {
-    "median": 398.0,
+    "median": 400.0,
     "p25": 304.0,
     "p10": 281.0,
-    "n": 667,
+    "n": 661,
     "ready": true,
     "delta_pct": -28
    },
@@ -53661,7 +53661,7 @@
   "MAD\u2192BUD": 120,
   "MAD\u2192WAW": 120
  },
- "updated_at": "2026-12-20T16:39:23+00:00",
+ "updated_at": "2026-12-21T20:41:34+00:00",
  "builds": {
   "Tokyo via LAX (Zipair)": {
    "floor": 976.0,
