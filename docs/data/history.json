@@ -1741,7 +1741,7 @@
     "median": 672.0,
     "p25": 600.0,
     "p10": 552.0,
-    "n": 1230,
+    "n": 1218,
     "ready": true,
     "delta_pct": -18
    },
@@ -3570,8 +3570,8 @@
    "stats": {
     "median": 824.5,
     "p25": 751.0,
-    "p10": 703.5,
-    "n": 696,
+    "p10": 702.8000000000001,
+    "n": 690,
     "ready": true,
     "delta_pct": 24
    },
@@ -5400,10 +5400,10 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 1694.0,
+    "median": 1698.5,
     "p25": 1376.0,
-    "p10": 1229.0,
-    "n": 594,
+    "p10": 1256.5,
+    "n": 576,
     "ready": true,
     "delta_pct": -8
    },
@@ -7196,9 +7196,9 @@
    "region": "latam",
    "stats": {
     "median": 526.0,
-    "p25": 421.5,
+    "p25": 421.0,
     "p10": 305.0,
-    "n": 711,
+    "n": 705,
     "ready": true,
     "delta_pct": -3
    },
@@ -8955,10 +8955,10 @@
    "kind": "destination",
    "region": "north_america",
    "stats": {
-    "median": 332.5,
-    "p25": 267.25,
-    "p10": 231.3,
-    "n": 634,
+    "median": 331.5,
+    "p25": 267.0,
+    "p10": 231.0,
+    "n": 628,
     "ready": true,
     "delta_pct": 9
    },
@@ -10736,10 +10736,10 @@
    "kind": "destination",
    "region": "latam",
    "stats": {
-    "median": 465.0,
-    "p25": 412.75,
-    "p10": 372.0,
-    "n": 572,
+    "median": 465.5,
+    "p25": 412.0,
+    "p10": 371.5,
+    "n": 566,
     "ready": true,
     "delta_pct": -1
    },
@@ -12357,10 +12357,10 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 860.5,
+    "median": 864.5,
     "p25": 749.0,
     "p10": 647.0,
-    "n": 592,
+    "n": 586,
     "ready": true,
     "delta_pct": 19
    },
@@ -13903,8 +13903,8 @@
    "stats": {
     "median": 313.0,
     "p25": 299.0,
-    "p10": 272.0,
-    "n": 501,
+    "p10": 273.0,
+    "n": 495,
     "ready": true,
     "delta_pct": -2
    },
@@ -15459,8 +15459,8 @@
    "stats": {
     "median": 382.0,
     "p25": 359.0,
-    "p10": 342.0,
-    "n": 551,
+    "p10": 339.6,
+    "n": 545,
     "ready": true,
     "delta_pct": -22
    },
@@ -17035,10 +17035,10 @@
    "kind": "positioning",
    "region": "north_america",
    "stats": {
-    "median": 409.0,
+    "median": 409.5,
     "p25": 362.0,
     "p10": 342.0,
-    "n": 474,
+    "n": 468,
     "ready": true,
     "delta_pct": -10
    },
@@ -18665,8 +18665,8 @@
    "stats": {
     "median": 1686.0,
     "p25": 1395.0,
-    "p10": 1260.5,
-    "n": 560,
+    "p10": 1257.5,
+    "n": 554,
     "ready": true,
     "delta_pct": -29
    },
@@ -20276,9 +20276,9 @@
    "region": "asia",
    "stats": {
     "median": 1851.0,
-    "p25": 1416.75,
-    "p10": 1300.5,
-    "n": 544,
+    "p25": 1418.5,
+    "p10": 1304.0,
+    "n": 540,
     "ready": true,
     "delta_pct": -3
    },
@@ -21886,9 +21886,9 @@
    "region": "asia",
    "stats": {
     "median": 1373.0,
-    "p25": 1032.0,
-    "p10": 876.2,
-    "n": 617,
+    "p25": 972.5,
+    "p10": 875.0,
+    "n": 599,
     "ready": true,
     "delta_pct": -42
    },
@@ -23542,12 +23542,12 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 2013.0,
-    "p25": 1462.5,
-    "p10": 1214.0,
-    "n": 451,
+    "median": 2035.0,
+    "p25": 1498.5,
+    "p10": 1218.0,
+    "n": 434,
     "ready": true,
-    "delta_pct": -2
+    "delta_pct": -3
    },
    "spark60": [
     1952.0,
@@ -25221,10 +25221,10 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 1373.0,
+    "median": 1374.0,
     "p25": 1258.0,
     "p10": 1119.0,
-    "n": 471,
+    "n": 465,
     "ready": true,
     "delta_pct": -8
    },
@@ -26738,12 +26738,12 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 1799.5,
-    "p25": 1455.0,
+    "median": 1805.0,
+    "p25": 1453.75,
     "p10": 1164.0,
-    "n": 470,
+    "n": 464,
     "ready": true,
-    "delta_pct": -33
+    "delta_pct": -34
    },
    "spark60": [
     2156.0,
@@ -28286,10 +28286,10 @@
    "kind": "destination",
    "region": "asia",
    "stats": {
-    "median": 1777.0,
-    "p25": 1439.0,
+    "median": 1780.0,
+    "p25": 1442.0,
     "p10": 1342.0,
-    "n": 493,
+    "n": 487,
     "ready": true,
     "delta_pct": -1
    },
@@ -29944,8 +29944,8 @@
    "stats": {
     "median": 938.0,
     "p25": 792.0,
-    "p10": 585.4000000000001,
-    "n": 515,
+    "p10": 577.0,
+    "n": 509,
     "ready": true,
     "delta_pct": -16
    },
@@ -31534,7 +31534,7 @@
     "median": 863.0,
     "p25": 816.0,
     "p10": 779.0,
-    "n": 511,
+    "n": 505,
     "ready": true,
     "delta_pct": -8
    },
@@ -33152,10 +33152,10 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 897.0,
-    "p25": 820.0,
-    "p10": 766.5,
-    "n": 436,
+    "median": 898.0,
+    "p25": 819.25,
+    "p10": 766.0,
+    "n": 430,
     "ready": true,
     "delta_pct": -4
    },
@@ -34762,9 +34762,9 @@
    "region": "europe",
    "stats": {
     "median": 735.0,
-    "p25": 666.0,
-    "p10": 619.8000000000001,
-    "n": 485,
+    "p25": 665.5,
+    "p10": 614.2,
+    "n": 479,
     "ready": true,
     "delta_pct": -9
    },
@@ -36351,12 +36351,12 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 834.0,
+    "median": 833.0,
     "p25": 750.0,
-    "p10": 729.8,
-    "n": 549,
+    "p10": 729.0,
+    "n": 540,
     "ready": true,
-    "delta_pct": 0
+    "delta_pct": 1
    },
    "spark60": [
     720.0,
@@ -37939,12 +37939,12 @@
    "kind": "destination",
    "region": "europe",
    "stats": {
-    "median": 872.0,
-    "p25": 740.5,
+    "median": 879.0,
+    "p25": 740.0,
     "p10": 661.0,
-    "n": 431,
+    "n": 425,
     "ready": true,
-    "delta_pct": 1
+    "delta_pct": 0
    },
    "spark60": [
     661.0,
@@ -39465,9 +39465,9 @@
    "region": "asia",
    "stats": {
     "median": 987.0,
-    "p25": 929.5,
+    "p25": 929.0,
     "p10": 846.0,
-    "n": 471,
+    "n": 465,
     "ready": true,
     "delta_pct": -2
    },
@@ -40964,9 +40964,9 @@
    "region": "europe",
    "stats": {
     "median": 217.0,
-    "p25": 190.0,
+    "p25": 189.0,
     "p10": 157.0,
-    "n": 495,
+    "n": 489,
     "ready": true,
     "delta_pct": -10
    },
@@ -42473,12 +42473,12 @@
    "kind": "connector",
    "region": "europe",
    "stats": {
-    "median": 168.0,
+    "median": 169.5,
     "p25": 135.0,
-    "p10": 110.0,
-    "n": 462,
+    "p10": 109.5,
+    "n": 456,
     "ready": true,
-    "delta_pct": -11
+    "delta_pct": -12
    },
    "spark60": [
     153.0,
@@ -43951,9 +43951,9 @@
    "region": "europe",
    "stats": {
     "median": 232.0,
-    "p25": 184.0,
+    "p25": 185.0,
     "p10": 135.0,
-    "n": 485,
+    "n": 479,
     "ready": true,
     "delta_pct": -19
    },
@@ -45421,9 +45421,9 @@
    "region": "north_america",
    "stats": {
     "median": 427.0,
-    "p25": 376.0,
-    "p10": 321.8,
-    "n": 460,
+    "p25": 376.25,
+    "p10": 327.6,
+    "n": 454,
     "ready": true,
     "delta_pct": 0
    },
@@ -46938,12 +46938,12 @@
    "kind": "connector",
    "region": "asia",
    "stats": {
-    "median": 1126.5,
-    "p25": 984.5,
+    "median": 1142.5,
+    "p25": 984.0,
     "p10": 894.0,
-    "n": 474,
+    "n": 468,
     "ready": true,
-    "delta_pct": -9
+    "delta_pct": -10
    },
    "spark60": [
     854.0,
@@ -48466,7 +48466,7 @@
     "median": 672.0,
     "p25": 600.0,
     "p10": 552.0,
-    "n": 1230,
+    "n": 1218,
     "ready": true,
     "delta_pct": -18
    },
@@ -49942,9 +49942,9 @@
    "region": "latam",
    "stats": {
     "median": 362.0,
-    "p25": 301.5,
+    "p25": 302.25,
     "p10": 254.0,
-    "n": 803,
+    "n": 794,
     "ready": true,
     "delta_pct": 3
    },
@@ -51458,7 +51458,7 @@
     "median": 400.0,
     "p25": 304.0,
     "p10": 281.0,
-    "n": 661,
+    "n": 655,
     "ready": true,
     "delta_pct": -28
    },
@@ -53661,7 +53661,7 @@
   "MAD\u2192BUD": 120,
   "MAD\u2192WAW": 120
  },
- "updated_at": "2026-12-21T20:41:34+00:00",
+ "updated_at": "2026-12-22T18:38:06+00:00",
  "builds": {
   "Tokyo via LAX (Zipair)": {
    "floor": 976.0,
